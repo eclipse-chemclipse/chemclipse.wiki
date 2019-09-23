@@ -1,3 +1,3 @@
 Welcome to the OpenChrom developer manual.
 
-### [Build on the command line](Build)
+### [Build on the Command Line](Build)
