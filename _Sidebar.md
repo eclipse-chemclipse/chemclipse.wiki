@@ -1,8 +1,5 @@
 #### [Home](Home)
-
-#### Project Management
-
-#### Documentation
-
-+ [User Manual](Chemclipse-User-Manual)
-+ [Developer Manual](Chemclipse-Developer-Manual)
++ [Development](Development)
+  + [Eclipse IDE](IDE)
+  + [Command Line](CLI)
+  + [Codestyle](Codestyle)
