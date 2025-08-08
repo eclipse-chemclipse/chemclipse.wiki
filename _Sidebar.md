@@ -1,5 +1,0 @@
-#### [Home](Home)
-+ [Development](Development)
-  + [Eclipse IDE](IDE)
-  + [Command Line](CLI)
-  + [Codestyle](Codestyle)
